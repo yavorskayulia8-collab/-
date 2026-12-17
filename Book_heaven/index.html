@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Книжковий Рай</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lora:wght@400;700&family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="section-main">
+    <img class="section-main-logo" src="img/logo.svg" alt="Логотип Книжковий Рай">
+    <h1 class="section-main-title">Книжковий Рай</h1>
+    <h2 class="section-main-subtitle">Відкрий для себе наступну чудову книгу</h2>
+    <button class="section-main-button" type="button" onclick="document.querySelector('.second-section').scrollIntoView({behavior:'smooth'})">Дізнатися більше</button>
+  </main>
+
+  <section class="second-section">
+    <img class="second-section-img" src="img/open-book.svg" alt="Відкрита книга">
+    <div class="second-section-info">
+      <h3 class="section-subtitle">Ласкаво просимо до Книжкового Раю</h3>
+      <h3 class="section-title">Про нашу бібліотеку</h3>
+      <p class="second-section-text">Ласкаво просимо до нашої бібліотеки, де ви знайдете широкий вибір книг для будь-якого віку та вподобань. Приходьте та насолоджуйтеся читанням у затишній атмосфері.</p>
+      <p class="second-section-name"><span class="second-section-name2">Іван Іваненко</span> - Засновник Книжкового Раю</p>
+    </div>
+  </section>
+
+  <section class="third-section">
+    <h3 class="section-subtitle">Рекомендовані книги</h3>
+    <h3 class="section-title">Наша колекція</h3>
+    <div class="third-section-books">
+      <div class="third-section-book">
+        <img class="book-img" src="img/book1.svg" alt="Кобзар">
+        <h4 class="book-title">Кобзар</h4>
+        <p class="book-author">Тарас Шевченко</p>
+        <p class="book-price">250 грн</p>
+      </div>
+      <div class="third-section-book">
+        <img class="book-img" src="img/book2.svg" alt="Intermezzo">
+        <h4 class="book-title">Intermezzo</h4>
+        <p class="book-author">Михайло Коцюбинський</p>
+        <p class="book-price">180 грн</p>
+      </div>
+      <div class="third-section-book">
+        <img class="book-img" src="img/book3.svg" alt="Лісова пісня">
+        <h4 class="book-title">Лісова пісня</h4>
+        <p class="book-author">Леся Українка</p>
+        <p class="book-price">210 грн</p>
+      </div>
+      <div class="third-section-book">
+        <img class="book-img" src="img/book4.svg" alt="Захар Беркут">
+        <h4 class="book-title">Захар Беркут</h4>
+        <p class="book-author">Іван Франко</p>
+        <p class="book-price">230 грн</p>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <h3 class="section-subtitle">Книжковий Рай</h3>
+    <h3 class="section-title footer-title">Приєднуйтесь до нашої спільноти</h3>
+    <p class="footer-text"><span class="footer-text-main">Підпишіться на нашу розсилку, щоб отримувати останні новини про новинки, ексклюзивні пропозиції та багато іншого.</span><br>Для запитів, будь ласка, зв'яжіться з нами за номером (+380) 123-456-789</p>
+    <form class="footer-form" onsubmit="event.preventDefault(); alert('Дякуємо! Ви підписалися на розсилку.'); this.reset();">
+      <p class="form-title">Ім’я</p>
+      <input class="form-input" type="text" name="name">
+      <p class="form-title">Електронна пошта</p>
+      <input class="form-input" type="email" name="email">
+      <p class="form-title">Телефон</p>
+      <input class="form-input" type="tel" name="phone">
+      <button class="footer-button" type="submit">Підписатися</button>
+    </form>
+  </footer>
+</body>
+</html>
